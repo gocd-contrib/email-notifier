@@ -60,7 +60,7 @@ repositories {
 
 ext {
     deps = [
-        gocdPluginApi: 'cd.go.plugin:go-plugin-api:26.1.0',
+        gocdPluginApi: 'cd.go.plugin:go-plugin-api:26.2.0',
     ]
 
     versions = project.ext.deps.collectEntries { lib, libGav -> [lib, libGav.split(':').last()] }
@@ -81,7 +81,7 @@ dependencies {
     testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
     testImplementation 'org.hamcrest:hamcrest-core:3.0'
-    testImplementation 'org.mockito:mockito-core:5.24.0'
+    testImplementation 'org.mockito:mockito-core:5.25.0'
     testImplementation('com.icegreen:greenmail:2.1.15') {
         exclude group: 'junit'
     }
